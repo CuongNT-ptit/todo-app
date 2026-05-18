@@ -19,3 +19,4 @@ addBtn.addEventListener("click", function(){
     taskList.appendChild(li);
     taskInput.value = "";
 });
+// add task feature
