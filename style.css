@@ -41,3 +41,11 @@ li{
     margin-bottom: 10px;
     border-radius: 5px;
 }
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.delete-btn{
+    background-color: red;
+}
